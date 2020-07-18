@@ -1,17 +1,23 @@
-## dijo
+`dijo` is short for "digital journal". It is a scriptable,
+curses-based, habit tracker program, written in Rust.
 
-`dijo` is short for digital journal. It is a curses-based
-habit tracker program, written in Rust.
+### Features
 
-### features
+ - **vim like motions**: navigate `dijo` with `hjkl`
+ - **`dijo` is modal**: different modes to view different
+   stats!
+ - **vim like command mode**: add with `:add`, delete with
+   `:delete`, sift months with `month-prev` and above all, quit with `:q`.
+ - **fully scriptable**: [configure `dijo` to
+   track your `git` commits](./Auto-Habits)!
 
- - vim like motions (`hjkl`)
- - modal in nature (à la vim)
- - vim like command mode
- - fully scriptable (coming soon)
+### Using `dijo`
 
-### screenshots
+ - [Getting started](./Getting-Started)
+ - [Automatically tracking habits](./Auto-Habits)
+ - [Command reference](./Commands)
 
+### Screenshots
 
 Day mode, shows days of the current month:
 

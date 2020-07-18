@@ -23,12 +23,12 @@ this case):
 # contents of ~/.gitconfig
 
 [core]
-hooksPath = /home/np/.hooks
+hooksPath = "/home/<username>/.hooks"
 ```
 
-Create a file `post-commit` in the `~/.hooks` directory,
-with the following contents (you should run `mkdir
-~/.hooks` if it dosen't exist):
+Create a file called `post-commit` in the `~/.hooks`
+directory, with the following contents (you should run
+`mkdir ~/.hooks` if it dosen't exist):
 
 ```
 #! /usr/bin/env bash
