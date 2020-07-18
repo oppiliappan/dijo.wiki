@@ -1,5 +1,3 @@
-## Usage
-
 ### Getting Started
 
 On running `dijo` at the command line, you are presented
@@ -31,7 +29,7 @@ Go ahead and add a couple more habits the same way:
 To track your progress for the day:
 
  - focus the habit you want to track, (the focused habit is
-   highlighted in bright white.
+   highlighted in bright white).
  - Hit `Enter` on the keyboard to increase the value, or
    `Backspace` to reduce it.
  - Once you reach your daily goal, the day is marked in
@@ -45,15 +43,6 @@ indicated on the statusline.
 
 Review your progress for previous months by pressing `[` on
 the keyboard, sift through months with `[` and `]`.
-
-### Automatically tracking Habits
-
-`dijo` is fully scriptable, you can configure programs such
-as `git` or `cmus` to trigger `dijo` everytime you make a
-commit or listen to a particular playlist! 
-
-Setup and Examples have been moved to the [Auto
-Habits](./Auto-Habits.md) page.
 
 ### Diving deeper
 
@@ -71,6 +60,9 @@ commands are:
   - control
     * `quit`, `q`
 
-Refer to the [Commands](./Commands.md) section for detailed
-explanations of each command.
+Refer to the [Commands](./Commands) section for more.
 
+### Further reading
+
+ - [Automatically tracking habits](./Auto-Habits)
+ - [Command reference](./Commands)
