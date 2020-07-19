@@ -30,7 +30,7 @@ currently focused habit are marked with a **[f]**.
     * `q` - save and quit 
     * `<Ctrl-c>` - quit without saving (subject to change)
 
-### Commands
+### Commandline
 
 Enter the command mode with `:`. Type out a command and
 press `<Enter>` on the keyboard to execute it. Most commands

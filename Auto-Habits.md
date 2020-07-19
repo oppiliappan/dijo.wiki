@@ -1,5 +1,3 @@
-### Automatically tracking habits
-
 `dijo` supports auto-trackable habits, that is, habits that
 can be updated via scripts. Add an auto-habit to, say, track
 your git commits:
@@ -16,7 +14,7 @@ dijo -c "track-up commits"   # a +1 on today's count
 dijo -c "track-down commits" # a -1 on today's count
 ```
 
-Firsty, point `git` to your hooks directory (`~/.hooks` in
+Firstly, point `git` to your hooks directory (`~/.hooks` in
 this case):
 
 ```toml
@@ -28,7 +26,7 @@ hooksPath = "/home/<username>/.hooks"
 
 Create a file called `post-commit` in the `~/.hooks`
 directory, with the following contents (you should run
-`mkdir ~/.hooks` if it dosen't exist):
+`mkdir ~/.hooks` if it doesn't exist):
 
 ```
 #! /usr/bin/env bash
@@ -42,5 +40,5 @@ dijo -c "track-up commits"
 chmod +x ~/.hooks/post-commit
 ```
 
-Voilà! Everytime you make a commit, `dijo` will
+Voilà! Every time you make a commit, `dijo` will
 automatically track it under the `commits` habit.

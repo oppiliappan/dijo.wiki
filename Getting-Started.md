@@ -1,5 +1,3 @@
-### Getting Started
-
 On running `dijo` at the command line, you are presented
 with a blank screen. This is the `DAY` mode, analogous to
 the `NORMAL` mode in Vim. In this mode, you may view stats
