@@ -1,0 +1,6 @@
+- [[Home]]
+- [[Getting-Started]]
+- [[Auto-Habits]]
+- [[Commands]]
+    * [[Commands#Keybinds]]
+    * [[Commands#Commandline]]
