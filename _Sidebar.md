@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Install]]
-    * [From crates.io](Install#From-crates.io)
+    * [From crates.io](Install#From-cratesio)
     * [From source](Install#From-source)
 - [[Getting-Started]]
 - [[Auto-Habits]]

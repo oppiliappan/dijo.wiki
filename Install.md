@@ -1,6 +1,6 @@
 Currently, you can install `dijo` in one of two ways:
 
- - [From crates.io](#From-crates.io)
+ - [From crates.io](#From-cratesio)
  - [From source](#From-source)
 
 But before that, you need to install Rust (using `rustup`)
