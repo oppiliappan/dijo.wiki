@@ -2,5 +2,5 @@
 - [[Getting-Started]]
 - [[Auto-Habits]]
 - [[Commands]]
-    * [[Commands#Keybinds]]
-    * [[Commands#Commandline]]
+    * [Keybinds](Commands#Keybinds)
+    * [Commandline](Commands#Commandline)
