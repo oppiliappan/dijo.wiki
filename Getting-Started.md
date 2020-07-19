@@ -13,17 +13,16 @@ took on Duolingo, and I aim to do 5 lessons each day:
 
  ```
 :add french  5
-       ^     ^
-       |     |
-       |    goal
-      name
+        |    |
+        `----|----- habit name
+              `---- goal (optional)
  ```
 
 Go ahead and add a couple more habits the same way:
 
 ```
 :add lifting 1   <-- a yes/no kind of habit (represented by a dot grid)
-:add water 8
+:add water       <-- no goal provided
 ```
 
 To track your progress for the day:
@@ -39,28 +38,10 @@ Check your weekly progress for a given habit by pressing `v`
 on the keyboard, this is `WEEK` mode, and press `esc` to go
 back to `DAY` mode. `Shift-v` is a shortcut to display
 weekly progress for every habit. The current mode is
-indicated on the statusline.
+indicated on the status line.
 
 Review your progress for previous months by pressing `[` on
 the keyboard, sift through months with `[` and `]`.
-
-### Diving deeper
-
-`dijo` includes a Vim-like command mode, enter this mode by
-pressing `:` (present only in the interactive mode). Valid
-commands are:
-
- - edit
-    * `add` (introduced previously)
-    * `delete`
-    * `edit`
- - navigation
-    * `month-next`, `mnext`
-    * `month-prev`, `mprev`
-  - control
-    * `quit`, `q`
-
-Refer to the [Commands](./Commands) section for more.
 
 ### Further reading
 

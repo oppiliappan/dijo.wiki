@@ -1,6 +1,6 @@
 ### Keybinds
 
-These are keybinds you can use at `DAY` or `WEEK` modes.
+These are key binds you can use at `DAY` or `WEEK` modes.
 Some of them are dependent on the currently focused habit
 and some are global. Those that are dependent on the
 currently focused habit are marked with a **[f]**.
@@ -22,8 +22,8 @@ currently focused habit are marked with a **[f]**.
     * `<Esc>` - return to `DAY` mode
 
  - Time Travel
-    * `[` - shift viewport back by one month
-    * `]` - shift viewport forward by one month
+    * `[` - shift view port back by one month
+    * `]` - shift view port forward by one month
     * `}` - return to present
 
  - Control
@@ -38,26 +38,39 @@ have 'aliases', or short forms.
 
 *Coming soon: error reporting on invalid commands*
 
- - Add (subject to change):
+ - Add: add a habit  
     * Inputs: name of habit, optional daily goal
     * Usage: `add <habit-name> [goal]`
     * Example: `:add french 5`
     * Aliases: `a`
 
- - Delete:
+ - Add Auto: add an auto-trackable habit  
+    * Inputs: name of habit, optional daily goal
+    * Usage: `add-auto <habit-name> [goal]`
+    * Example: `:add-auto commits 5`
+    * Aliases: `aa`
+
+ - Delete: delete a habit  
     * Inputs: name of habit to delete
     * Usage: `delete <habit-name>`
     * Example: `:delete water`
     * Aliases: `d`
 
- - Month motions:
+ - Month motions: stats from the past  
     * Inputs: None
     * Usage: `month-prev`, `month-next`
-    * Example: `month-prev`
+    * Example: `:month-prev`
     * Aliases: `mprev`, `mnext`
 
- - Quit:
+ - Tracking: For use only with `dijo --command`, works only
+   on auto-habits  
+    * Inputs: name of habit to track up/down
+    * Usage: `track-up <habit-name>`, `track-down <habit-name>`
+    * Example: `:track-up commits`
+    * Aliases: `tup`, `tdown`
+
+ - Quit: quit  
     * Inputs: None
     * Usage: `quit`
-    * Example: `quit`
+    * Example: `:quit`
     * Aliases: `q`

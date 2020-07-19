@@ -5,7 +5,7 @@ can be updated via scripts. Add an auto-habit to, say, track
 your git commits:
 
  ```
-:add commits 5 auto
+:add-auto commits 5
  ```
 
 You can control `dijo` externally by calling it with the
