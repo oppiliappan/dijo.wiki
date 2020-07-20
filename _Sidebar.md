@@ -4,6 +4,9 @@
     * [From source](Install#From-source)
 - [[Getting-Started]]
 - [[Auto-Habits]]
+- [[Modes]]
+    * [DAY mode](Modes#day-mode)
+    * [WEEK mode](Modes#week-mode)
 - [[Commands]]
     * [Keybinds](Commands#Keybinds)
     * [Commandline](Commands#Commandline)
