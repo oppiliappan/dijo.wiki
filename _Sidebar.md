@@ -10,3 +10,7 @@
 - [[Commands]]
     * [Keybinds](Commands#Keybinds)
     * [Commandline](Commands#Commandline)
+- [[Internals]]
+    * [Files](Internals#files)
+    * [Data format](Internals#data-format)
+    * [File watchers](Internals#file-watchers)
