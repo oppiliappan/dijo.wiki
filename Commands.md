@@ -12,7 +12,6 @@ currently focused habit are marked with a **[f]**.
     * `l` - move one cell to the right (aliases: `<Shift-Tab>`, `<Arrow-Right>`)
 
  - Editing
-    * `d` - delete currently focused habit (subject to change)
     * `<Enter>` - increment the currently focused habit (aliases: `n`) **[f]**
     * `<Backspace>` - decrement the currently focused habit (aliases: `p`) **[f]**
 
@@ -27,16 +26,20 @@ currently focused habit are marked with a **[f]**.
     * `}` - return to present
 
  - Control
-    * `q` - save and quit 
     * `<Ctrl-c>` - quit without saving (subject to change)
 
 ### Commandline
 
 Enter the command mode with `:`. Type out a command and
 press `<Enter>` on the keyboard to execute it. Most commands
-have 'aliases', or short forms.
+have 'aliases', or short forms. Command mode supports
+auto-complete also.
 
-*Coming soon: error reporting on invalid commands*
+ - Help: show command syntax
+    * Inputs: optional command or alias
+    * Usage: `help [command]`
+    * Example: `:help aa`
+    * Aliases: `h`
 
  - Add: add a habit  
     * Inputs: name of habit, optional daily goal
@@ -69,8 +72,29 @@ have 'aliases', or short forms.
     * Example: `:track-up commits`
     * Aliases: `tup`, `tdown`
 
+ - Write: write progress to disk
+    * Inputs: None
+    * Usage: `write`
+    * Example: `:write`
+    * Aliases: `w`
+
  - Quit: quit  
     * Inputs: None
     * Usage: `quit`
     * Example: `:quit`
     * Aliases: `q`
+
+#### Tab completions
+
+You can hit `<Tab>` on the keyboard inside Command mode to
+trigger completions. For example:
+
+```shell
+:d<Tab>
+# completes to
+:delete
+
+:delete fr<Tab>
+# completes to
+:delete french
+```
