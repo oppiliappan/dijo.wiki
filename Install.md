@@ -1,7 +1,8 @@
-Currently, you can install `dijo` in one of two ways:
+You can install `dijo` in a variety ways:
 
- - [From crates.io](#From-cratesio)
- - [From source](#From-source)
+ - [Crates.io](#From-cratesio)
+ - [Nixpkgs](#From-nixpkgs)
+ - [Source](#From-source)
 
 But before that, you need to install Rust (using `rustup`)
 
@@ -29,7 +30,16 @@ $ cargo install dijo
 # ... does some stuff ...
 
 $ dijo -V
-dijo 0.1.1   # yay!
+dijo 0.2.2   # yay!
+```
+
+### From nixpkgs
+
+`dijo` is available on the latest unstable channel of
+nixpkgs (maintained by [@Infinisil](https://github.com/Infinisil)):
+
+```
+$ nix-env -f channel:nixpkgs-unstable -iA dijo
 ```
 
 ### From source
