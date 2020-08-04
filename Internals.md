@@ -9,7 +9,7 @@ They are saved in a human-readable format: JSON (a lot of
 work went into this). These files are saved in different
 directories based on your operating system:
 
- - Linux: `$XDG_DATA_HOME/dijo/*.json`
+ - GNU/Linux: `$XDG_DATA_HOME/dijo/*.json`
  - MacOS: `$HOME/Library/Application Support/rs.nerdypepper.dijo/*.json`
  - Win10: `{FOLDERID_RoamingAppData}\nerdypepper\dijo\data\*.json`
 

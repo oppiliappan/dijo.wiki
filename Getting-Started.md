@@ -43,5 +43,6 @@ the keyboard, sift through months with `[` and `]`.
 
 ### Further reading
 
+ - [Customization](./Customization.md)
  - [Automatically tracking habits](./Auto-Habits)
  - [Command reference](./Commands)
