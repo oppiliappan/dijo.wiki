@@ -50,3 +50,16 @@ and passing a string to it as a command:
 ```
 $ dijo -c "track-up commits"
 ```
+
+You can hit `<Tab>` on the keyboard inside Command mode to
+trigger completions. For example:
+
+```shell
+:d<Tab>
+# completes to
+:delete
+
+:delete fr<Tab>
+# completes to
+:delete french
+```

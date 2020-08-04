@@ -15,6 +15,7 @@ Rust.
 ### Using `dijo`
 
  - [Getting started](./Getting-Started)
+ - [Customization](./Customization)
  - [Automatically tracking habits](./Auto-Habits)
  - [Command reference](./Commands)
 

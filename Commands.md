@@ -78,7 +78,7 @@ auto-complete also.
     * Example: `:write`
     * Aliases: `w`
 
- - Quit: quit  
+ - Quit: save and quit  
     * Inputs: None
     * Usage: `quit`
     * Example: `:quit`
