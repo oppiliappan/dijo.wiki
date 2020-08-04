@@ -13,7 +13,7 @@
     * [Commandline](Commands#Commandline)
 - [[Internals]]
     * [Files](Internals#files)
-     - [Data](Internals#data-files)
-     - [Config](Internals#config-files)
+        - [Data](Internals#data-files)
+        - [Config](Internals#config-files)
     * [Data format](Internals#data-format)
     * [File watchers](Internals#file-watchers)
