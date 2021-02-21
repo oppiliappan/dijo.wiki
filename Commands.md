@@ -10,6 +10,10 @@ currently focused habit are marked with a **[f]**.
     * `j` - move one cell down (aliases: `<Arrow-Down>`)
     * `k` - move one cell up (alases: `<Arrow-Up>`)
     * `l` - move one cell to the right (aliases: `<Shift-Tab>`, `<Arrow-Right>`)
+    * `H` - move the cursor to the left **[f]**
+    * `J` - move one cursor down **[f]**
+    * `K` - move one cursor up **[f]**
+    * `L` - move one cursor to the right **[f]**
 
  - Editing
     * `<Enter>` - increment the currently focused habit (aliases: `n`) **[f]**
@@ -23,7 +27,7 @@ currently focused habit are marked with a **[f]**.
  - Time Travel
     * `[` - shift view port back by one month
     * `]` - shift view port forward by one month
-    * `}` - return to present
+    * `}` - return to today
 
  - Control
     * `<Ctrl-c>` - quit without saving (subject to change)
@@ -77,6 +81,12 @@ auto-complete also.
     * Usage: `write`
     * Example: `:write`
     * Aliases: `w`
+    * 
+ - Write and quit: save and quit  
+    * Inputs: None
+    * Usage: `wq`
+    * Example: `:wq`
+    * Aliases: None
 
  - Quit: save and quit  
     * Inputs: None
