@@ -45,7 +45,7 @@ auto-complete also.
     * Example: `:help aa`
     * Aliases: `h`
 
- - Add: add a habit  
+ - Add: add a habit (see [Habit Types](./Habits.md))
     * Inputs: name of habit, optional daily goal
     * Usage: `add <habit-name> [goal]`
     * Example: `:add french 5`

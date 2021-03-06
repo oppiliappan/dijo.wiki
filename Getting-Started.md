@@ -13,7 +13,7 @@ took on Duolingo, and I aim to do 5 lessons each day:
 :add french  5
         |    |
         `----|----- habit name
-              `---- goal (optional)
+              `---- goal string (optional)
  ```
 
 Go ahead and add a couple more habits the same way:
@@ -21,6 +21,7 @@ Go ahead and add a couple more habits the same way:
 ```
 :add lifting 1   <-- a yes/no kind of habit (represented by a dot grid)
 :add water       <-- no goal provided
+:add running 1.0 <-- a habit that can track fractional values (0.6 km, for example)
 ```
 
 To track your progress for the day:
